@@ -1,0 +1,5 @@
+# Environment / rahasia
+.env
+.env.*
+!.env.example
+node_modules/
